@@ -1,0 +1,46 @@
+seed = 20261126
+replicates = 1500
+quick_replicates = 96
+field_bounds_ut = [-5.0, 5.0]
+reference_field_ut = 1.65
+test_fields_ut = [-2.8, 0.0, 1.65]
+field_grid_points = 801
+readout_contrast = 0.9
+t1_ms = 60.0
+t2_ms = 3.8
+overhead_ms = 2.0
+
+[finite_pulse]
+times_ms = [1.2, 3.0, 5.0]
+total_shots = [72, 360, 1800]
+max_bias_to_matched_sd = 0.25
+max_rmse_to_matched_rmse = 1.10
+min_coverage_wilson_lower = 0.92
+
+[[finite_pulse.regimes]]
+label = "Fast, small errors"
+nominal_drive_rad_per_ms = 24.0
+fractional_amplitude_error = 0.005
+analyzer_phase_error_deg = 0.5
+
+[[finite_pulse.regimes]]
+label = "Finite, calibrated pulses"
+nominal_drive_rad_per_ms = 4.0
+fractional_amplitude_error = 0.0
+analyzer_phase_error_deg = 0.0
+
+[[finite_pulse.regimes]]
+label = "Finite, imperfect pulses"
+nominal_drive_rad_per_ms = 4.0
+fractional_amplitude_error = -0.08
+analyzer_phase_error_deg = 8.0
+
+[calibration]
+regime_label = "Finite, imperfect pulses"
+total_shots = [360, 1800]
+single_wait_ms = 3.0
+expanded_waits_ms = [1.2, 4.8]
+profile_contrast_bounds = [0.3, 1.0]
+wrong_readout_contrast = 0.72
+wrong_t2_ms = 4.75
+wrong_fractional_amplitude_error = 0.0

@@ -1,0 +1,92 @@
+{
+  "trace_case_ids": [
+    "Bright decay",
+    "Stored, protected",
+    "Static mixing",
+    "Scheduled mixing"
+  ],
+  "trigger_tau": 4.0,
+  "pulse_width_tau": 3.0,
+  "pulse_mismatch_over_gamma_ref": 1.0,
+  "deadline_after_trigger_tau": 8.0,
+  "independent_rates": [
+    0.0,
+    0.06
+  ],
+  "examples_by_independent_rate": {
+    "0.0": {
+      "peak_collective_flux": 0.27067056647322923,
+      "peak_tau": 6.000000011458307,
+      "peak_latency_from_trigger": 2.000000011458307,
+      "tau_at_5pct_collective_emission": 4.817691447163957,
+      "dark_before_trigger": 1.0,
+      "first_dark_1_over_e_tau": 6.715353347891798,
+      "collective_emission_at_deadline": 0.6888257369596849,
+      "independent_emission_at_deadline": 0.0,
+      "remaining_dark_at_deadline": 0.3111691772991499,
+      "remaining_excitation_at_deadline": 0.3111742630403156
+    },
+    "0.06": {
+      "peak_collective_flux": 0.18949537981355338,
+      "peak_tau": 5.886792427026891,
+      "peak_latency_from_trigger": 1.8867924270268912,
+      "tau_at_5pct_collective_emission": 4.91951156077689,
+      "dark_before_trigger": 0.7866278610665535,
+      "first_dark_1_over_e_tau": 6.04671256198103,
+      "collective_emission_at_deadline": 0.4782433322225069,
+      "independent_emission_at_deadline": 0.37029189324593753,
+      "remaining_dark_at_deadline": 0.1514622990355695,
+      "remaining_excitation_at_deadline": 0.15146477453155513
+    }
+  },
+  "bright_baseline_peak_flux": 2.0,
+  "static_mixing_peak_tau": 2.0,
+  "static_mixing_peak_flux": 0.2706705664732254,
+  "scan_points": 4182,
+  "sampled_yield_optima": [
+    {
+      "independent_over_gamma_ref": 0.0,
+      "trigger_tau": 0.0,
+      "mismatch_over_gamma_ref": 1.75,
+      "peak_collective_flux": 0.5234459806184248,
+      "i_collective_at_deadline": 0.999952090601215
+    },
+    {
+      "independent_over_gamma_ref": 0.0,
+      "trigger_tau": 4.0,
+      "mismatch_over_gamma_ref": 1.75,
+      "peak_collective_flux": 0.5234459806184248,
+      "i_collective_at_deadline": 0.999952090601215
+    },
+    {
+      "independent_over_gamma_ref": 0.0,
+      "trigger_tau": 8.0,
+      "mismatch_over_gamma_ref": 1.75,
+      "peak_collective_flux": 0.5234459806184248,
+      "i_collective_at_deadline": 0.999952090601215
+    },
+    {
+      "independent_over_gamma_ref": 0.06,
+      "trigger_tau": 0.0,
+      "mismatch_over_gamma_ref": 1.85,
+      "peak_collective_flux": 0.512983400409994,
+      "i_collective_at_deadline": 0.909842057242041
+    },
+    {
+      "independent_over_gamma_ref": 0.06,
+      "trigger_tau": 4.0,
+      "mismatch_over_gamma_ref": 1.85,
+      "peak_collective_flux": 0.4035270350271609,
+      "i_collective_at_deadline": 0.7157071113966994
+    },
+    {
+      "independent_over_gamma_ref": 0.06,
+      "trigger_tau": 8.0,
+      "mismatch_over_gamma_ref": 1.85,
+      "peak_collective_flux": 0.31742560844594375,
+      "i_collective_at_deadline": 0.5629951541881071
+    }
+  ],
+  "max_scan_probability_balance_error": 8.881784197001252e-16,
+  "scheduled_reduced_vs_full_final_abs_error": 1.2388978731792122e-12
+}

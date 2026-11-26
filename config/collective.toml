@@ -1,0 +1,24 @@
+# Time is tau = Gamma_ref*t. All rates are divided by Gamma_ref.
+[window]
+duration = 8.0
+points = 401
+
+[[bath]]
+name = "Independent"
+correlation = 0.0
+independent = 0.0
+
+[[bath]]
+name = "Collective"
+correlation = 1.0
+independent = 0.0
+
+[[bath]]
+name = "Collective + local"
+correlation = 1.0
+independent = 0.2
+
+[[bath]]
+name = "Partial"
+correlation = 0.7
+independent = 0.0

@@ -1,0 +1,44 @@
+{
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "qutip": "5.3.1"
+  },
+  "drive_parameters": {
+    "detuning": 0.72,
+    "drive": 1.4,
+    "phase": 0.63,
+    "t1_ms": 9.0,
+    "tphi_ms": 5.0
+  },
+  "maximum_element_error_vs_qutip": 1.0431766561680433e-11,
+  "maximum_trace_error": 2.220446049250313e-16,
+  "maximum_hermiticity_error": 0.0,
+  "minimum_eigenvalue": -2.7755575615628914e-17,
+  "solver_refinement": [
+    {
+      "rtol": 1e-06,
+      "atol": 1e-08,
+      "max_error": 6.11357562518947e-07
+    },
+    {
+      "rtol": 1e-09,
+      "atol": 1e-11,
+      "max_error": 5.952087045420886e-10
+    },
+    {
+      "rtol": 1e-11,
+      "atol": 1e-13,
+      "max_error": 7.539986835839987e-12
+    }
+  ],
+  "tighter_reference": {
+    "rtol": 1e-13,
+    "atol": 1e-15
+  },
+  "limits": {
+    "maximum_element_error_vs_qutip": 2e-09,
+    "invariants": 2e-11
+  },
+  "passed": true
+}

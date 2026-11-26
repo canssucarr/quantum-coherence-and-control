@@ -1,0 +1,100 @@
+{
+  "units": {
+    "time": "ms",
+    "angular_frequency": "rad/ms",
+    "field": "uT"
+  },
+  "proton_gamma_rad_per_ms_per_uT": 0.2675221870829105,
+  "larmor": {
+    "trajectory_field_uT": 3.7380077178050284,
+    "larmor_magnitude_rad_per_ms": 1.0,
+    "max_bloch_difference": 3.5373759477153044e-10,
+    "max_frequency_fit_error_rad_per_ms": 1.368416491231983e-11
+  },
+  "rabi": {
+    "cases": {
+      "Resonant": {
+        "detuning_rad_per_ms": 0.0,
+        "inversion_at_nominal_pi": 0.999999999999042,
+        "average_fidelity_to_X_pi": 0.9999999999994246
+      },
+      "Detuned": {
+        "detuning_rad_per_ms": 1.0,
+        "inversion_at_nominal_pi": 0.3165638355200801,
+        "average_fidelity_to_X_pi": 0.5443758903458685
+      },
+      "Resonant with loss": {
+        "detuning_rad_per_ms": 0.0,
+        "inversion_at_nominal_pi": 0.8119378242404768,
+        "average_fidelity_to_X_pi": 0.8232397573425244
+      },
+      "Detuned with loss": {
+        "detuning_rad_per_ms": 1.0,
+        "inversion_at_nominal_pi": 0.3127973954871028,
+        "average_fidelity_to_X_pi": 0.5296778374546862
+      }
+    },
+    "max_closed_probability_error": 7.791617351315949e-11
+  },
+  "pulse_maps": {
+    "points_per_map": 3721,
+    "max_analytical_metric_error_vs_matrix_exponential": 7.771561172376096e-16,
+    "inversion_at_phase_error_pi_over_2": 1.0,
+    "average_gate_fidelity_at_phase_error_pi_over_2": 0.3333333333333333
+  },
+  "relaxation": {
+    "cases": {
+      "Closed": {
+        "T1_ms": null,
+        "Tphi_ms": null,
+        "T1_fit_ms": null,
+        "T1_fit_error_ms": null,
+        "T2_ms": null,
+        "T2_fit_ms": null,
+        "T2_fit_error_ms": null,
+        "max_population_error": 0.0,
+        "max_coherence_error": 1.820068540325792e-10
+      },
+      "Relaxation only": {
+        "T1_ms": 8.0,
+        "Tphi_ms": null,
+        "T1_fit_ms": 7.9999999999400355,
+        "T1_fit_error_ms": 5.996447782763425e-11,
+        "T2_ms": 16.0,
+        "T2_fit_ms": 16.000000000951765,
+        "T2_fit_error_ms": 9.517648891232966e-10,
+        "max_population_error": 5.844474904037611e-11,
+        "max_coherence_error": 1.3604950499512825e-10
+      },
+      "Pure dephasing only": {
+        "T1_ms": null,
+        "Tphi_ms": 12.0,
+        "T1_fit_ms": null,
+        "T1_fit_error_ms": null,
+        "T2_ms": 12.0,
+        "T2_fit_ms": 12.000000000682594,
+        "T2_fit_error_ms": 6.825935372489766e-10,
+        "max_population_error": 0.0,
+        "max_coherence_error": 1.0156886443013491e-10
+      },
+      "Both Markovian channels": {
+        "T1_ms": 8.0,
+        "Tphi_ms": 12.0,
+        "T1_fit_ms": 7.999999999940032,
+        "T1_fit_error_ms": 5.996803054131306e-11,
+        "T2_ms": 6.857142857142858,
+        "T2_fit_ms": 6.857142857388665,
+        "T2_fit_error_ms": 2.4580693036568846e-10,
+        "max_population_error": 5.844502659613227e-11,
+        "max_coherence_error": 2.616307170910659e-11
+      }
+    },
+    "static_sigma_rad_per_ms": 0.45,
+    "T2star_gaussian_only_ms": 3.1426968052735447,
+    "T2star_gaussian_fit_ms": 3.142696805273545,
+    "T2star_gaussian_fit_error_ms": 4.440892098500626e-16,
+    "combined_1_over_e_time_ms": 2.503991136875926,
+    "max_static_contrast_error": 5.22558342083701e-16,
+    "max_combined_contrast_error": 2.3223534206806562e-11
+  }
+}

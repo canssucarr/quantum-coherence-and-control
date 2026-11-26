@@ -1,0 +1,62 @@
+{
+  "coupling_over_g_ref": 1.0,
+  "time_stop": 8.0,
+  "cases": [
+    {
+      "label": "Oscillatory",
+      "kappa": 3.0,
+      "gamma": 3.0,
+      "discriminant": -1.0,
+      "photon_population_max_abs_error": 1.748719224980988e-12,
+      "analytic_peak_tau": 0.5880026035475675,
+      "numerical_peak_tau": 0.588002605475492,
+      "numerical_peak_population": 0.05272514476167698,
+      "pe_at_tau_1": 0.014534168683044258,
+      "cavity_yield_at_time_stop": 0.15384615381727212,
+      "atom_yield_at_time_stop": 0.8461538461449761,
+      "asymptotic_cavity_yield": 0.15384615384615385
+    },
+    {
+      "label": "Critical",
+      "kappa": 5.0,
+      "gamma": 1.0,
+      "discriminant": 0.0,
+      "photon_population_max_abs_error": 4.6753503846197475e-12,
+      "analytic_peak_tau": 0.6666666666666666,
+      "numerical_peak_tau": 0.6666666666090013,
+      "numerical_peak_population": 0.060149014770623004,
+      "pe_at_tau_1": 0.19914827347146524,
+      "cavity_yield_at_time_stop": 0.3703703659940085,
+      "atom_yield_at_time_stop": 0.6296296285320439,
+      "asymptotic_cavity_yield": 0.37037037037037035
+    },
+    {
+      "label": "Overdamped",
+      "kappa": 5.75,
+      "gamma": 0.25,
+      "discriminant": 0.890625,
+      "photon_population_max_abs_error": 8.269211704270418e-12,
+      "analytic_peak_tau": 0.7841366743906134,
+      "numerical_peak_tau": 0.7841366609614633,
+      "numerical_peak_population": 0.06998774956390202,
+      "pe_at_tau_1": 0.46854923487168326,
+      "cavity_yield_at_time_stop": 0.7047830403061802,
+      "atom_yield_at_time_stop": 0.29497291852323315,
+      "asymptotic_cavity_yield": 0.7049808429118773
+    },
+    {
+      "label": "Overdamped, rates exchanged",
+      "kappa": 0.25,
+      "gamma": 5.75,
+      "discriminant": 0.890625,
+      "photon_population_max_abs_error": 6.52741315859684e-13,
+      "analytic_peak_tau": 0.7841366743906134,
+      "numerical_peak_tau": 0.7841366829229784,
+      "numerical_peak_population": 0.06998774956502393,
+      "pe_at_tau_1": 0.0005917981715350383,
+      "cavity_yield_at_time_stop": 0.030642740882875618,
+      "atom_yield_at_time_stop": 0.9693118688573783,
+      "asymptotic_cavity_yield": 0.03065134099616858
+    }
+  ]
+}

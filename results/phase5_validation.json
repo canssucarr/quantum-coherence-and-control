@@ -1,0 +1,860 @@
+{
+  "verification_date": "2026-11-26",
+  "baseline": {
+    "collected": 91,
+    "passed": 91,
+    "failed": 0,
+    "skipped": 0,
+    "pytest_elapsed_seconds": 5.36,
+    "marked_qutip_passed": 3,
+    "marked_qutip_elapsed_seconds": 4.61
+  },
+  "environment": {
+    "platform": "Windows 11 x64 (10.0.26300)",
+    "python": "3.12.1",
+    "system_site_packages": false,
+    "install": "fresh environment, pinned public wheels installed offline, non-editable local package from source-only copy",
+    "pip_check": "passed",
+    "dependencies": {
+      "colorama": "0.4.6",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "fonttools": "4.69.1",
+      "iniconfig": "2.3.1",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pillow": "13.0.0",
+      "pluggy": "1.7.0",
+      "Pygments": "2.21.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "qutip": "5.3.1",
+      "scipy": "1.18.1",
+      "setuptools": "84.2.1",
+      "tzdata": "2026.6"
+    }
+  },
+  "pytest": {
+    "collected": 100,
+    "passed": 100,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "junit_elapsed_seconds": 5.541,
+    "pytest_elapsed_seconds": 5.55,
+    "cases": [
+      {
+        "name": "tests.test_collective::test_tensor_basis_and_collective_selection_rules",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective::test_localized_excitation_analytic[1-0]",
+        "seconds": 0.011,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective::test_localized_excitation_analytic[0-0]",
+        "seconds": 0.009,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective::test_localized_excitation_analytic[1-0.15]",
+        "seconds": 0.017,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective::test_localized_excitation_analytic[0.65-0.08]",
+        "seconds": 0.015,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective::test_localized_excitation_analytic[-0.4-0]",
+        "seconds": 0.011,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective::test_bright_and_dark_in_pure_collective_bath",
+        "seconds": 0.016,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective::test_fully_inverted_independent_decay",
+        "seconds": 0.01,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective::test_closed_evolution_conserves_excitation",
+        "seconds": 0.005,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective::test_nonphysical_rates_rejected",
+        "seconds": 0.0,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective::test_combined_channels_preserve_density_and_balance",
+        "seconds": 0.094,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective::test_independent_qutip_agreement",
+        "seconds": 0.817,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective_robustness::test_reduced_dark_trajectory_matches_full_density[parameters0]",
+        "seconds": 0.066,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective_robustness::test_reduced_dark_trajectory_matches_full_density[parameters1]",
+        "seconds": 0.074,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective_robustness::test_reduced_dark_trajectory_matches_full_density[parameters2]",
+        "seconds": 0.058,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective_robustness::test_reduced_dark_trajectory_matches_full_density[parameters3]",
+        "seconds": 0.027,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective_robustness::test_reduced_dark_trajectory_matches_full_density[parameters4]",
+        "seconds": 0.055,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective_robustness::test_imbalanced_channel_rotates_the_protected_state",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collective_robustness::test_delayed_release_translates_in_ideal_storage_and_loses_weight_with_local_decay",
+        "seconds": 0.002,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dicke::test_fully_excited_two_emitter_collective_repeated_rate",
+        "seconds": 0.006,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dicke::test_independent_count_distribution_is_binomial[2]",
+        "seconds": 0.005,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dicke::test_independent_count_distribution_is_binomial[5]",
+        "seconds": 0.008,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dicke::test_independent_count_distribution_is_binomial[8]",
+        "seconds": 0.009,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dicke::test_localized_collective_population_is_trapped_in_dark_sector",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dicke::test_closed_form_ladder_bound_and_initial_intensity_slope",
+        "seconds": 0.071,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dicke::test_tensor_and_reduced_emission_agree",
+        "seconds": 0.297,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_fidelity::test_closed_resonant_swap_requires_known_phase_correction",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_fidelity::test_fidelity_against_full_density_and_independent_no_jump_propagation",
+        "seconds": 0.004,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_fidelity::test_average_and_worst_case_formulas_include_state_dependent_postselection",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_tensor_basis_and_ladder_matrix_elements",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_transfer_matches_sector_solution[0--1.2]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_transfer_matches_sector_solution[0-0.0]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_transfer_matches_sector_solution[0-1.2]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_transfer_matches_sector_solution[1--1.2]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_transfer_matches_sector_solution[1-0.0]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_transfer_matches_sector_solution[1-1.2]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_transfer_matches_sector_solution[2--1.2]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_transfer_matches_sector_solution[2-0.0]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_transfer_matches_sector_solution[2-1.2]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_resonant_transfer_preserves_amplitude_and_phase",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_zero_coupling_has_no_population_transfer[0.0]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_zero_coupling_has_no_population_transfer[1.2]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_density_matrix_and_excitation_conservation_with_sector_coherence",
+        "seconds": 0.002,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_fock_cutoff_keeps_complete_excitation_pair",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_jaynes_cummings::test_scientific_solvers_agree_on_complex_state_trajectory",
+        "seconds": 0.011,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_density_physicality",
+        "seconds": 0.081,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_channel_probability_conservation",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_full_trajectory_agrees_with_independent_qutip",
+        "seconds": 0.119,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_full_and_reduced_density_and_channel_yields_agree",
+        "seconds": 0.0,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_zero_loss_recovers_closed_coherent_state",
+        "seconds": 0.096,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_zero_coupling_has_independent_exponential_decay",
+        "seconds": 0.0,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_equal_rates_decay_multiplies_the_closed_doublet",
+        "seconds": 0.0,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_critical_decay_has_polynomial_times_exponential",
+        "seconds": 0.0,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_resonant_prediction_zero_coupling_gives_an_identically_empty_cavity",
+        "seconds": 0.003,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_fock_cutoff_for_single_excitation",
+        "seconds": 0.043,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_refining_ode_tolerances_reduces_density_error",
+        "seconds": 0.071,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_integrated_channels_recover_analytical_infinite_time_branching",
+        "seconds": 0.237,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_first_requested_time_can_be_after_zero",
+        "seconds": 0.003,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_control::test_pauli_algebra_spin_rotations_and_norm",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_control::test_larmor_frequency_and_analytic_bloch_vector",
+        "seconds": 0.003,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_control::test_rabi_probability_agrees_with_direct_density_evolution[0.0]",
+        "seconds": 0.006,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_control::test_rabi_probability_agrees_with_direct_density_evolution[0.9]",
+        "seconds": 0.006,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_control::test_rabi_probability_agrees_with_direct_density_evolution[-1.3]",
+        "seconds": 0.007,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_control::test_unitary_gate_metric_matches_cardinal_channel_and_exposes_phase_error",
+        "seconds": 0.021,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_control::test_longitudinal_and_transverse_decay_with_physical_density[inf-inf]",
+        "seconds": 0.007,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_control::test_longitudinal_and_transverse_decay_with_physical_density[8.0-inf]",
+        "seconds": 0.01,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_control::test_longitudinal_and_transverse_decay_with_physical_density[inf-12.0]",
+        "seconds": 0.01,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_control::test_longitudinal_and_transverse_decay_with_physical_density[8.0-12.0]",
+        "seconds": 0.012,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_control::test_quadrature_recovers_static_gaussian_line_shape_and_t2star",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_design::test_analytic_optima_match_numerical_search[None]",
+        "seconds": 0.0,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_design::test_analytic_optima_match_numerical_search[0.0]",
+        "seconds": 0.0,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_design::test_analytic_optima_match_numerical_search[0.4]",
+        "seconds": 0.0,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_design::test_analytic_optima_match_numerical_search[2.0]",
+        "seconds": 0.0,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_design::test_analytic_optima_match_numerical_search[6.0]",
+        "seconds": 0.0,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_design::test_integral_shot_allocation_satisfies_budget_and_dominates_grid",
+        "seconds": 0.0,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_imperfect_inference::test_finite_control_and_readout_against_density_matrix_segments",
+        "seconds": 0.117,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_imperfect_inference::test_amplitude_error_uses_fixed_duration_and_high_drive_recovers_ideal_pulses",
+        "seconds": 0.003,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_imperfect_inference::test_profile_matches_direct_scalar_optimizer_including_bounds",
+        "seconds": 0.004,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_imperfect_inference::test_global_grid_interpolates_boundary_cells_and_keeps_the_tallest_mode",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_imperfect_inference::test_identifiability_requires_complementary_settings",
+        "seconds": 0.006,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_metrology::test_probability_matches_independent_spin_sequence",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_metrology::test_binomial_likelihood_uses_exact_endpoints_and_matches_scipy",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_metrology::test_wilson_bounds_match_scipy_including_endpoints",
+        "seconds": 0.002,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_metrology::test_synthetic_counts_are_seeded_and_have_binomial_moments",
+        "seconds": 0.019,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_metrology::test_single_cosine_has_aliases_but_short_quadrature_pair_distinguishes_them",
+        "seconds": 0.0,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_metrology::test_classical_fisher_matches_finite_difference",
+        "seconds": 0.0,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_metrology::test_mle_recovers_field_and_is_stable_under_grid_refinement",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_metrology::test_mle_refines_the_first_and_last_search_cells",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_metrology::test_lr_interval_survives_a_plot_grid_with_no_accepted_samples",
+        "seconds": 0.002,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_metrology::test_repeated_estimation_uncertainty_in_regular_regime",
+        "seconds": 0.127,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_model::test_pauli_algebra_and_rotation",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_model::test_zero_noise_matches_unitary_and_preserves_ket_norm",
+        "seconds": 0.005,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_model::test_driven_density_and_tolerance_vs_qutip",
+        "seconds": 0.135,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_sequences::test_ideal_ramsey_phase_shift_and_amplitude",
+        "seconds": 0.002,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_sequences::test_gaussian_ensemble_visibility",
+        "seconds": 0.002,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_sequences::test_hahn_refocuses_static_offsets_and_retains_markov_decay[inf-inf]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_sequences::test_hahn_refocuses_static_offsets_and_retains_markov_decay[inf-3.1]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_sequences::test_hahn_refocuses_static_offsets_and_retains_markov_decay[5.6-4.5]",
+        "seconds": 0.001,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_sequences::test_refocusing_area_error_for_static_ensemble",
+        "seconds": 0.002,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_sequences::test_finite_ramsey_and_echo_against_full_density_evolution",
+        "seconds": 0.031,
+        "outcome": "passed"
+      }
+    ]
+  },
+  "qutip_marker_run": {
+    "collected": 3,
+    "passed": 3,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "junit_elapsed_seconds": 3.254,
+    "pytest_elapsed_seconds": 3.25,
+    "deselected": 97,
+    "cases": [
+      {
+        "name": "tests.test_collective::test_independent_qutip_agreement",
+        "seconds": 0.639,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_open_dynamics::test_full_trajectory_agrees_with_independent_qutip",
+        "seconds": 0.089,
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_spin_model::test_driven_density_and_tolerance_vs_qutip",
+        "seconds": 0.141,
+        "outcome": "passed"
+      }
+    ]
+  },
+  "regeneration": {
+    "full": {
+      "mode": "full",
+      "steps": [
+        {
+          "module": "atom_photon.validation",
+          "seconds": 2.954
+        },
+        {
+          "module": "atom_photon.open_validation",
+          "seconds": 2.617
+        },
+        {
+          "module": "collective.validation",
+          "seconds": 2.468
+        },
+        {
+          "module": "spin.validation",
+          "seconds": 2.251
+        },
+        {
+          "module": "atom_photon.experiment",
+          "seconds": 5.127
+        },
+        {
+          "module": "atom_photon.open_experiment",
+          "seconds": 16.116
+        },
+        {
+          "module": "atom_photon.open_regimes",
+          "seconds": 3.777
+        },
+        {
+          "module": "atom_photon.fidelity",
+          "seconds": 2.562
+        },
+        {
+          "module": "collective.experiment",
+          "seconds": 3.097
+        },
+        {
+          "module": "collective.robustness",
+          "seconds": 21.414
+        },
+        {
+          "module": "collective.dicke",
+          "seconds": 4.255
+        },
+        {
+          "module": "collective.summary",
+          "seconds": 3.205
+        },
+        {
+          "module": "spin.control",
+          "seconds": 6.633
+        },
+        {
+          "module": "spin.sequences",
+          "seconds": 3.931
+        },
+        {
+          "module": "spin.metrology",
+          "seconds": 17.795
+        },
+        {
+          "module": "spin.design",
+          "seconds": 2.986
+        },
+        {
+          "module": "spin.summary",
+          "seconds": 3.31
+        },
+        {
+          "module": "spin.imperfect_inference",
+          "seconds": 13.813
+        },
+        {
+          "module": "portfolio",
+          "seconds": 1.869
+        }
+      ],
+      "seconds": 120.183,
+      "comparison": {
+        "identical": [
+          "atom_photon/data/dressed_energies.csv",
+          "atom_photon/data/peak_transfer.csv",
+          "atom_photon/data/population_dynamics.csv",
+          "atom_photon/figures/dressed_energies.png",
+          "atom_photon/figures/peak_transfer.png",
+          "atom_photon/figures/population_dynamics.png",
+          "atom_photon/summary.json",
+          "collective/baselines.json",
+          "collective/data/dark_leakage_rates.csv",
+          "collective/data/dark_lifetimes.csv",
+          "collective/data/dark_mechanisms.csv",
+          "collective/data/dark_release_scan.csv",
+          "collective/data/dark_release_traces.csv",
+          "collective/data/dark_robustness_map.csv",
+          "collective/data/dicke_metrics.csv",
+          "collective/data/dicke_trajectories.csv",
+          "collective/data/two_emitter_baselines.csv",
+          "collective/dicke_summary.json",
+          "collective/figures/collective_summary.png",
+          "collective/figures/dark_mechanisms.png",
+          "collective/figures/dark_release.png",
+          "collective/figures/dark_robustness.png",
+          "collective/figures/dicke_emission.png",
+          "collective/figures/two_emitter_baselines.png",
+          "collective/release.json",
+          "collective/robustness.json",
+          "collective/validation.json",
+          "open_atom_photon/data/coupling_detuning.csv",
+          "open_atom_photon/data/dissipative_dynamics.csv",
+          "open_atom_photon/data/extraction_deadlines.csv",
+          "open_atom_photon/data/extraction_tradeoff.csv",
+          "open_atom_photon/data/gamma_kappa.csv",
+          "open_atom_photon/data/resonant_regimes.csv",
+          "open_atom_photon/data/state_transfer_fidelity.csv",
+          "open_atom_photon/fidelity_summary.json",
+          "open_atom_photon/figures/dissipative_dynamics.png",
+          "open_atom_photon/figures/extraction_tradeoff.png",
+          "open_atom_photon/figures/resonant_regimes.png",
+          "open_atom_photon/figures/state_transfer_fidelity.png",
+          "open_atom_photon/figures/transfer_maps.png",
+          "open_atom_photon/regimes.json",
+          "open_atom_photon/summary.json",
+          "open_atom_photon/validation.json",
+          "portfolio/research_summary.png",
+          "spin/control.json",
+          "spin/data/field_estimation.csv",
+          "spin/data/field_likelihood.csv",
+          "spin/data/field_reconstruction.csv",
+          "spin/data/field_trials.csv",
+          "spin/data/hahn_echo_envelopes.csv",
+          "spin/data/hahn_echo_errors.csv",
+          "spin/data/interrogation_curves.csv",
+          "spin/data/interrogation_optima.csv",
+          "spin/data/larmor.csv",
+          "spin/data/larmor_field.csv",
+          "spin/data/pulse_maps.csv",
+          "spin/data/pulse_phase.csv",
+          "spin/data/rabi.csv",
+          "spin/data/ramsey_fringes.csv",
+          "spin/data/ramsey_visibility.csv",
+          "spin/data/spin_relaxation.csv",
+          "spin/data/static_dispersion.csv",
+          "spin/data/synthetic_ramsey.csv",
+          "spin/figures/hahn_echo.png",
+          "spin/figures/interrogation_design.png",
+          "spin/figures/metrology_monte_carlo.png",
+          "spin/figures/pulse_robustness.png",
+          "spin/figures/ramsey_inference.png",
+          "spin/figures/ramsey_interferometry.png",
+          "spin/figures/spin_larmor.png",
+          "spin/figures/spin_rabi.png",
+          "spin/figures/spin_relaxation.png",
+          "spin/figures/spin_summary.png",
+          "spin/interrogation_design.json",
+          "spin/metrology_summary.json",
+          "spin/sequences.json",
+          "spin/validation.json",
+          "spin_inference/data/calibration_estimation.csv",
+          "spin_inference/data/calibration_profiles.csv",
+          "spin_inference/data/finite_pulse_estimation.csv",
+          "spin_inference/data/finite_pulse_profiles.csv",
+          "spin_inference/data/ideal_pulse_adequacy.csv",
+          "spin_inference/figures/calibration_inference.png",
+          "spin_inference/figures/finite_pulse_inference.png",
+          "spin_inference/summary.json",
+          "validation.json"
+        ],
+        "different": [],
+        "missing": [],
+        "pdf_pairs": [
+          "atom_photon/figures/dressed_energies.pdf",
+          "atom_photon/figures/peak_transfer.pdf",
+          "atom_photon/figures/population_dynamics.pdf",
+          "collective/figures/collective_summary.pdf",
+          "collective/figures/dark_mechanisms.pdf",
+          "collective/figures/dark_release.pdf",
+          "collective/figures/dark_robustness.pdf",
+          "collective/figures/dicke_emission.pdf",
+          "collective/figures/two_emitter_baselines.pdf",
+          "open_atom_photon/figures/dissipative_dynamics.pdf",
+          "open_atom_photon/figures/extraction_tradeoff.pdf",
+          "open_atom_photon/figures/resonant_regimes.pdf",
+          "open_atom_photon/figures/state_transfer_fidelity.pdf",
+          "open_atom_photon/figures/transfer_maps.pdf",
+          "portfolio/research_summary.pdf",
+          "spin/figures/hahn_echo.pdf",
+          "spin/figures/interrogation_design.pdf",
+          "spin/figures/metrology_monte_carlo.pdf",
+          "spin/figures/pulse_robustness.pdf",
+          "spin/figures/ramsey_inference.pdf",
+          "spin/figures/ramsey_interferometry.pdf",
+          "spin/figures/spin_larmor.pdf",
+          "spin/figures/spin_rabi.pdf",
+          "spin/figures/spin_relaxation.pdf",
+          "spin/figures/spin_summary.pdf",
+          "spin_inference/figures/calibration_inference.pdf",
+          "spin_inference/figures/finite_pulse_inference.pdf"
+        ]
+      }
+    },
+    "quick": {
+      "mode": "quick",
+      "steps": [
+        {
+          "module": "atom_photon.validation",
+          "seconds": 3.153
+        },
+        {
+          "module": "atom_photon.open_validation",
+          "seconds": 2.804
+        },
+        {
+          "module": "collective.validation",
+          "seconds": 2.423
+        },
+        {
+          "module": "spin.validation",
+          "seconds": 2.264
+        },
+        {
+          "module": "spin.imperfect_inference",
+          "seconds": 6.786
+        }
+      ],
+      "seconds": 17.43
+    },
+    "scientific_pdf_renders": {
+      "dpi": 120,
+      "identical": [
+        "atom_photon/figures/dressed_energies.pdf",
+        "atom_photon/figures/peak_transfer.pdf",
+        "atom_photon/figures/population_dynamics.pdf",
+        "collective/figures/collective_summary.pdf",
+        "collective/figures/dark_mechanisms.pdf",
+        "collective/figures/dark_release.pdf",
+        "collective/figures/dark_robustness.pdf",
+        "collective/figures/dicke_emission.pdf",
+        "collective/figures/two_emitter_baselines.pdf",
+        "open_atom_photon/figures/dissipative_dynamics.pdf",
+        "open_atom_photon/figures/extraction_tradeoff.pdf",
+        "open_atom_photon/figures/resonant_regimes.pdf",
+        "open_atom_photon/figures/state_transfer_fidelity.pdf",
+        "open_atom_photon/figures/transfer_maps.pdf",
+        "portfolio/research_summary.pdf",
+        "spin/figures/hahn_echo.pdf",
+        "spin/figures/interrogation_design.pdf",
+        "spin/figures/metrology_monte_carlo.pdf",
+        "spin/figures/pulse_robustness.pdf",
+        "spin/figures/ramsey_inference.pdf",
+        "spin/figures/ramsey_interferometry.pdf",
+        "spin/figures/spin_larmor.pdf",
+        "spin/figures/spin_rabi.pdf",
+        "spin/figures/spin_relaxation.pdf",
+        "spin/figures/spin_summary.pdf",
+        "spin_inference/figures/calibration_inference.pdf",
+        "spin_inference/figures/finite_pulse_inference.pdf"
+      ],
+      "different": []
+    }
+  },
+  "numerical_records": {
+    "closed": "validation.json",
+    "open": "open_atom_photon/validation.json",
+    "collective": "collective/validation.json",
+    "dicke": "collective/dicke_summary.json",
+    "spin": "spin/validation.json",
+    "inference": "spin_inference/summary.json"
+  },
+  "representative_errors": {
+    "closed_spectral_population_vs_analytic": 1.4988010832439613e-15,
+    "closed_qutip_atomic_population_vs_spectral": 5.734717145600143e-10,
+    "open_qutip_density_element": 1.4192693415197008e-11,
+    "open_minimum_eigenvalue": -3.570505002770119e-12,
+    "collective_qutip_density_element": 2.7468027852303767e-12,
+    "dicke_tensor_flux_over_reference_rate": 1.154414783438671e-10,
+    "dicke_minimum_rung_probability": -4.371924200168309e-12,
+    "spin_qutip_density_element": 1.0431766561680433e-11
+  }
+}

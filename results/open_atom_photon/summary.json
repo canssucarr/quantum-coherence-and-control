@@ -1,0 +1,224 @@
+{
+  "configuration": {
+    "window": {
+      "duration": 8.0,
+      "trajectory_points": 401,
+      "samples_per_period": 64
+    },
+    "dynamics": {
+      "coupling": 1.0,
+      "cases": [
+        {
+          "label": "Closed",
+          "detuning": 0.0,
+          "kappa": 0.0,
+          "gamma": 0.0
+        },
+        {
+          "label": "Balanced decay",
+          "detuning": 0.0,
+          "kappa": 0.25,
+          "gamma": 0.25
+        },
+        {
+          "label": "Leakage dominated",
+          "detuning": 0.0,
+          "kappa": 0.9,
+          "gamma": 0.08
+        },
+        {
+          "label": "Detuned",
+          "detuning": 1.5,
+          "kappa": 0.4,
+          "gamma": 0.15
+        }
+      ]
+    },
+    "coupling_detuning": {
+      "coupling_min": 0.2,
+      "coupling_max": 2.2,
+      "coupling_points": 51,
+      "detuning_min": -3.0,
+      "detuning_max": 3.0,
+      "detuning_points": 61,
+      "kappa": 0.1,
+      "gamma": 0.08
+    },
+    "cavity_atomic_decay": {
+      "kappa_min": 0.0,
+      "kappa_max": 4.0,
+      "kappa_points": 65,
+      "gamma_min": 0.0,
+      "gamma_max": 1.5,
+      "gamma_points": 49,
+      "coupling": 1.0,
+      "detuning": 0.0
+    },
+    "extraction_tradeoff": {
+      "kappa_min": 0.0,
+      "kappa_max": 6.0,
+      "kappa_points": 121,
+      "coupling": 1.0,
+      "detuning": 0.0,
+      "gamma": 0.4,
+      "shorter_windows": [
+        1.0,
+        2.0,
+        4.0
+      ]
+    }
+  },
+  "dynamics": [
+    {
+      "label": "Closed",
+      "detuning": 0.0,
+      "kappa": 0.0,
+      "gamma": 0.0,
+      "peak_probability": 1.0,
+      "peak_tau": 1.5707963267948966,
+      "closed_peak_probability": 1.0,
+      "closed_peak_tau": 1.5707963267948966,
+      "peak_probability_change": 0.0,
+      "peak_tau_change": 0.0,
+      "second_to_first_local_peak_ratio": 1.0,
+      "cavity_yield_at_window": 0.0,
+      "atomic_yield_at_window": 0.0,
+      "remaining_at_window": 1.0,
+      "cavity_yield_infinite_time": 0.0,
+      "density_vs_reduced_max_error": 1.8008039504024964e-10,
+      "probability_balance_max_error": 2.220446049250313e-16,
+      "ground_vs_integrated_yield_max_error": 0.0
+    },
+    {
+      "label": "Balanced decay",
+      "detuning": 0.0,
+      "kappa": 0.25,
+      "gamma": 0.25,
+      "peak_probability": 0.6858375275606097,
+      "peak_tau": 1.4464413322481304,
+      "closed_peak_probability": 1.0,
+      "closed_peak_tau": 1.5707963267948966,
+      "peak_probability_change": -0.31416247243939033,
+      "peak_tau_change": -0.12435499454676613,
+      "second_to_first_local_peak_ratio": 0.4559381277659964,
+      "cavity_yield_at_window": 0.4260408406751242,
+      "atomic_yield_at_window": 0.4386238760882628,
+      "remaining_at_window": 0.13533528323661265,
+      "cavity_yield_infinite_time": 0.49230769230769234,
+      "density_vs_reduced_max_error": 1.2385925618474403e-10,
+      "probability_balance_max_error": 5.551115123125783e-16,
+      "ground_vs_integrated_yield_max_error": 4.440892098500626e-16
+    },
+    {
+      "label": "Leakage dominated",
+      "detuning": 0.0,
+      "kappa": 0.9,
+      "gamma": 0.08,
+      "peak_probability": 0.5058888644181679,
+      "peak_tau": 1.354282349442746,
+      "closed_peak_probability": 1.0,
+      "closed_peak_tau": 1.5707963267948966,
+      "peak_probability_change": -0.49411113558183206,
+      "peak_tau_change": -0.2165139773521505,
+      "second_to_first_local_peak_ratio": 0.20746695346143063,
+      "cavity_yield_at_window": 0.8817740512858384,
+      "atomic_yield_at_window": 0.09644659725447376,
+      "remaining_at_window": 0.02177935145968808,
+      "cavity_yield_infinite_time": 0.9021290244978148,
+      "density_vs_reduced_max_error": 1.3914569496620288e-10,
+      "probability_balance_max_error": 3.3306690738754696e-16,
+      "ground_vs_integrated_yield_max_error": 3.885780586188048e-16
+    },
+    {
+      "label": "Detuned",
+      "detuning": 1.5,
+      "kappa": 0.4,
+      "gamma": 0.15,
+      "peak_probability": 0.4596017665115355,
+      "peak_tau": 1.17074330611475,
+      "closed_peak_probability": 0.6400000000000001,
+      "closed_peak_tau": 1.2566370614359172,
+      "peak_probability_change": -0.18039823348846462,
+      "peak_tau_change": -0.08589375532116716,
+      "second_to_first_local_peak_ratio": 0.5094850884014499,
+      "cavity_yield_at_window": 0.4170464150354409,
+      "atomic_yield_at_window": 0.40575538113612475,
+      "remaining_at_window": 0.1771982038284338,
+      "cavity_yield_infinite_time": 0.4976953312784549,
+      "density_vs_reduced_max_error": 1.07356734613262e-10,
+      "probability_balance_max_error": 6.661338147750939e-16,
+      "ground_vs_integrated_yield_max_error": 3.3306690738754696e-16
+    }
+  ],
+  "coupling_detuning": {
+    "points": 3111,
+    "max_probability_budget_error": 1.3322676295501878e-15,
+    "max_peak_probability_change_on_refinement": 1.1102230246251565e-15,
+    "max_peak_tau_change_on_refinement": 3.594680109131332e-12,
+    "window_end_maxima": 0,
+    "point_count_at_or_above": {
+      "0.5": 2055,
+      "0.75": 1076,
+      "0.9": 256
+    }
+  },
+  "cavity_atomic_decay": {
+    "points": 3185,
+    "max_probability_budget_error": 2.220446049250313e-15,
+    "max_peak_probability_change_on_refinement": 7.771561172376096e-16,
+    "max_peak_tau_change_on_refinement": 3.757660849146305e-12,
+    "window_end_maxima": 0,
+    "point_count_at_or_above": {
+      "0.5": 268,
+      "0.75": 49,
+      "0.9": 9
+    }
+  },
+  "extraction_tradeoff": {
+    "intracavity": {
+      "value": 0.7440793977217798,
+      "kappa": 0.0,
+      "intracavity_probability": 0.7440793977217798,
+      "finite_cavity_yield": 0.0,
+      "infinite_cavity_yield": 0.0
+    },
+    "finite_window_yield": {
+      "value": 0.6943419106873976,
+      "kappa": 2.0075799976229898,
+      "intracavity_probability": 0.2268395580888675,
+      "finite_cavity_yield": 0.6943419106873976,
+      "infinite_cavity_yield": 0.6944430642526802
+    },
+    "infinite_time_yield": {
+      "value": 0.6944444444444444,
+      "kappa": 2.0000000667953453,
+      "intracavity_probability": 0.22762626525708318,
+      "finite_cavity_yield": 0.6943405019536938,
+      "infinite_cavity_yield": 0.6944444444444444
+    },
+    "finite_deadline_optima": [
+      {
+        "window_tau": 1.0,
+        "value": 0.27508058853977535,
+        "kappa": 3.9199463432513015
+      },
+      {
+        "window_tau": 2.0,
+        "value": 0.6065054788250759,
+        "kappa": 2.365151557316903
+      },
+      {
+        "window_tau": 4.0,
+        "value": 0.6872911124976402,
+        "kappa": 2.31524938667471
+      },
+      {
+        "window_tau": 8.0,
+        "value": 0.6943419106873976,
+        "kappa": 2.0075799976229898
+      }
+    ]
+  },
+  "time_extrema_root_tolerance": 1e-11,
+  "relative_probability_tie_tolerance": 2e-12
+}

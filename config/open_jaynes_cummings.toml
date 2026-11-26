@@ -1,0 +1,61 @@
+# Rates and angular frequencies are divided by g_ref. Time is tau = g_ref * t.
+[window]
+duration = 8.0
+trajectory_points = 401
+samples_per_period = 64
+
+[dynamics]
+coupling = 1.0
+
+[[dynamics.cases]]
+label = "Closed"
+detuning = 0.0
+kappa = 0.0
+gamma = 0.0
+
+[[dynamics.cases]]
+label = "Balanced decay"
+detuning = 0.0
+kappa = 0.25
+gamma = 0.25
+
+[[dynamics.cases]]
+label = "Leakage dominated"
+detuning = 0.0
+kappa = 0.90
+gamma = 0.08
+
+[[dynamics.cases]]
+label = "Detuned"
+detuning = 1.50
+kappa = 0.40
+gamma = 0.15
+
+[coupling_detuning]
+coupling_min = 0.2
+coupling_max = 2.2
+coupling_points = 51
+detuning_min = -3.0
+detuning_max = 3.0
+detuning_points = 61
+kappa = 0.10
+gamma = 0.08
+
+[cavity_atomic_decay]
+kappa_min = 0.0
+kappa_max = 4.0
+kappa_points = 65
+gamma_min = 0.0
+gamma_max = 1.5
+gamma_points = 49
+coupling = 1.0
+detuning = 0.0
+
+[extraction_tradeoff]
+kappa_min = 0.0
+kappa_max = 6.0
+kappa_points = 121
+coupling = 1.0
+detuning = 0.0
+gamma = 0.4
+shorter_windows = [1.0, 2.0, 4.0]

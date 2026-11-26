@@ -1,0 +1,61 @@
+{
+  "configuration": {
+    "model": {
+      "levels": 2
+    },
+    "dynamics": {
+      "coupling": 1.0,
+      "detunings": [
+        0.0,
+        2.0
+      ],
+      "time_stop": 8.0,
+      "time_points": 401
+    },
+    "sweep": {
+      "coupling_min": 0.15,
+      "coupling_max": 2.0,
+      "coupling_points": 65,
+      "detuning_min": -6.0,
+      "detuning_max": 6.0,
+      "detuning_points": 121
+    },
+    "energies": {
+      "coupling": 1.0,
+      "detuning_min": -6.0,
+      "detuning_max": 6.0,
+      "detuning_points": 241
+    }
+  },
+  "dynamics": {
+    "coupling": 1.0,
+    "cases": [
+      {
+        "detuning": 0.0,
+        "analytic_first_peak_tau": 1.5707963267948966,
+        "analytic_peak_transfer": 1.0,
+        "numerical_transfer_at_first_peak": 0.9999999999999996,
+        "max_abs_population_error": 5.551115123125783e-16,
+        "max_abs_excitation_drift": 6.661338147750939e-16
+      },
+      {
+        "detuning": 2.0,
+        "analytic_first_peak_tau": 1.1107207345395915,
+        "analytic_peak_transfer": 0.4999999999999999,
+        "numerical_transfer_at_first_peak": 0.49999999999999994,
+        "max_abs_population_error": 1.1102230246251565e-15,
+        "max_abs_excitation_drift": 3.3306690738754696e-16
+      }
+    ]
+  },
+  "peak_transfer": {
+    "grid_points": 7865,
+    "max_abs_probability_error": 9.992007221626409e-16
+  },
+  "dressed_energies": {
+    "coupling": 1.0,
+    "numerical_resonant_gap": 2.0,
+    "analytic_resonant_gap": 2.0,
+    "max_abs_energy_error": 8.881784197001252e-16
+  }
+}

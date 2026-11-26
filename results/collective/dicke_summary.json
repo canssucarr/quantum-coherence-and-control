@@ -1,0 +1,511 @@
+{
+  "sizes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "window_tau": [
+    0.0,
+    8.0
+  ],
+  "tensor_benchmark_max_abs_errors": {
+    "populations": 3.85665943625213e-11,
+    "intensity": 1.154414783438671e-10,
+    "integrated_emission": 3.856692742942869e-11
+  },
+  "max_excitation_balance_abs_error": 6.217248937900877e-15,
+  "max_normalization_abs_error": 7.771561172376096e-16,
+  "minimum_count_probability": -4.371924200168309e-12,
+  "ode_tolerances": {
+    "standard": [
+      1e-12,
+      1e-14
+    ],
+    "refined": [
+      1e-13,
+      1e-15
+    ],
+    "tensor": [
+      1e-11,
+      1e-13
+    ]
+  },
+  "max_peak_intensity_change_tightening_tolerance": 1.127986593019159e-13,
+  "max_peak_tau_change_tightening_tolerance": 1.3211653993039363e-14,
+  "validation_thresholds": {
+    "tensor": 5e-09,
+    "balance": 5e-11,
+    "population": 5e-11,
+    "peak_intensity": 5e-08,
+    "peak_tau": 5e-08
+  },
+  "passed": true,
+  "cases": [
+    {
+      "emitters": 2,
+      "configuration": "fully_inverted",
+      "channel": "collective",
+      "initial_excitations": 2,
+      "peak_tau": 0.0,
+      "peak_intensity": 2.0,
+      "emitted_by_tau_8": 1.999997974366855,
+      "remaining_at_tau_8": 2.0256331456667284e-06,
+      "balance_max_error": 8.881784197001252e-16
+    },
+    {
+      "emitters": 2,
+      "configuration": "fully_inverted",
+      "channel": "independent",
+      "initial_excitations": 2,
+      "peak_tau": 0.0,
+      "peak_intensity": 2.0,
+      "emitted_by_tau_8": 1.9993290747441947,
+      "remaining_at_tau_8": 0.0006709252558062877,
+      "balance_max_error": 1.3322676295501878e-15
+    },
+    {
+      "emitters": 2,
+      "configuration": "symmetric_partial",
+      "channel": "collective",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 2.0,
+      "emitted_by_tau_8": 0.9999998874648252,
+      "remaining_at_tau_8": 1.1253517507130267e-07,
+      "balance_max_error": 4.440892098500626e-16
+    },
+    {
+      "emitters": 2,
+      "configuration": "symmetric_partial",
+      "channel": "independent",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.9996645373720968,
+      "remaining_at_tau_8": 0.00033546262790351626,
+      "balance_max_error": 4.440892098500626e-16
+    },
+    {
+      "emitters": 2,
+      "configuration": "localized_one",
+      "channel": "collective",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.49999994373241263,
+      "remaining_at_tau_8": 0.5000000562675874,
+      "balance_max_error": 0.0
+    },
+    {
+      "emitters": 2,
+      "configuration": "localized_one",
+      "channel": "independent",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.9996645373720968,
+      "remaining_at_tau_8": 0.00033546262790351626,
+      "balance_max_error": 4.440892098500626e-16
+    },
+    {
+      "emitters": 3,
+      "configuration": "fully_inverted",
+      "channel": "collective",
+      "initial_excitations": 3,
+      "peak_tau": 0.1567073747579657,
+      "peak_intensity": 3.2248468320563286,
+      "emitted_by_tau_8": 2.999999996489049,
+      "remaining_at_tau_8": 3.5109514174618036e-09,
+      "balance_max_error": 1.7763568394002505e-15
+    },
+    {
+      "emitters": 3,
+      "configuration": "fully_inverted",
+      "channel": "independent",
+      "initial_excitations": 3,
+      "peak_tau": 0.0,
+      "peak_intensity": 3.0,
+      "emitted_by_tau_8": 2.998993612116291,
+      "remaining_at_tau_8": 0.0010063878837090914,
+      "balance_max_error": 8.881784197001252e-16
+    },
+    {
+      "emitters": 3,
+      "configuration": "symmetric_partial",
+      "channel": "collective",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 3.0,
+      "emitted_by_tau_8": 0.9999999999622488,
+      "remaining_at_tau_8": 3.775142653646083e-11,
+      "balance_max_error": 3.3306690738754696e-16
+    },
+    {
+      "emitters": 3,
+      "configuration": "symmetric_partial",
+      "channel": "independent",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.9996645373720964,
+      "remaining_at_tau_8": 0.0003354626279037392,
+      "balance_max_error": 2.220446049250313e-16
+    },
+    {
+      "emitters": 3,
+      "configuration": "localized_one",
+      "channel": "collective",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.33333333332074955,
+      "remaining_at_tau_8": 0.6666666666792505,
+      "balance_max_error": 0.0
+    },
+    {
+      "emitters": 3,
+      "configuration": "localized_one",
+      "channel": "independent",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.9996645373720964,
+      "remaining_at_tau_8": 0.0003354626279037392,
+      "balance_max_error": 2.220446049250313e-16
+    },
+    {
+      "emitters": 4,
+      "configuration": "fully_inverted",
+      "channel": "collective",
+      "initial_excitations": 4,
+      "peak_tau": 0.21355450289702044,
+      "peak_intensity": 4.857408853946621,
+      "emitted_by_tau_8": 3.9999999999965286,
+      "remaining_at_tau_8": 3.4700526213709988e-12,
+      "balance_max_error": 1.7763568394002505e-15
+    },
+    {
+      "emitters": 4,
+      "configuration": "fully_inverted",
+      "channel": "independent",
+      "initial_excitations": 4,
+      "peak_tau": 0.0,
+      "peak_intensity": 4.0,
+      "emitted_by_tau_8": 3.9986581494883864,
+      "remaining_at_tau_8": 0.0013418505116119415,
+      "balance_max_error": 2.220446049250313e-15
+    },
+    {
+      "emitters": 4,
+      "configuration": "symmetric_partial",
+      "channel": "collective",
+      "initial_excitations": 2,
+      "peak_tau": 0.0,
+      "peak_intensity": 6.0,
+      "emitted_by_tau_8": 1.9999999999999605,
+      "remaining_at_tau_8": 3.799821089173553e-14,
+      "balance_max_error": 1.5543122344752192e-15
+    },
+    {
+      "emitters": 4,
+      "configuration": "symmetric_partial",
+      "channel": "independent",
+      "initial_excitations": 2,
+      "peak_tau": 0.0,
+      "peak_intensity": 2.0,
+      "emitted_by_tau_8": 1.999329074744193,
+      "remaining_at_tau_8": 0.0006709252558065342,
+      "balance_max_error": 6.661338147750939e-16
+    },
+    {
+      "emitters": 4,
+      "configuration": "localized_one",
+      "channel": "collective",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.24999999999999684,
+      "remaining_at_tau_8": 0.7500000000000031,
+      "balance_max_error": 0.0
+    },
+    {
+      "emitters": 4,
+      "configuration": "localized_one",
+      "channel": "independent",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.9996645373720967,
+      "remaining_at_tau_8": 0.0003354626279037301,
+      "balance_max_error": 4.440892098500626e-16
+    },
+    {
+      "emitters": 5,
+      "configuration": "fully_inverted",
+      "channel": "collective",
+      "initial_excitations": 5,
+      "peak_tau": 0.23297355647518275,
+      "peak_intensity": 6.878732873940436,
+      "emitted_by_tau_8": 4.999999999999997,
+      "remaining_at_tau_8": 2.5744429098602386e-15,
+      "balance_max_error": 1.7763568394002505e-15
+    },
+    {
+      "emitters": 5,
+      "configuration": "fully_inverted",
+      "channel": "independent",
+      "initial_excitations": 5,
+      "peak_tau": 0.0,
+      "peak_intensity": 5.0,
+      "emitted_by_tau_8": 4.998322686860483,
+      "remaining_at_tau_8": 0.0016773131395148846,
+      "balance_max_error": 2.6645352591003757e-15
+    },
+    {
+      "emitters": 5,
+      "configuration": "symmetric_partial",
+      "channel": "collective",
+      "initial_excitations": 2,
+      "peak_tau": 0.0,
+      "peak_intensity": 8.0,
+      "emitted_by_tau_8": 1.9999999999999991,
+      "remaining_at_tau_8": 9.55269158868178e-18,
+      "balance_max_error": 1.1102230246251565e-15
+    },
+    {
+      "emitters": 5,
+      "configuration": "symmetric_partial",
+      "channel": "independent",
+      "initial_excitations": 2,
+      "peak_tau": 0.0,
+      "peak_intensity": 2.0,
+      "emitted_by_tau_8": 1.9993290747441927,
+      "remaining_at_tau_8": 0.0006709252558066633,
+      "balance_max_error": 1.1102230246251565e-15
+    },
+    {
+      "emitters": 5,
+      "configuration": "localized_one",
+      "channel": "collective",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.2,
+      "remaining_at_tau_8": 0.8,
+      "balance_max_error": 0.0
+    },
+    {
+      "emitters": 5,
+      "configuration": "localized_one",
+      "channel": "independent",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.999664537372096,
+      "remaining_at_tau_8": 0.0003354626279038855,
+      "balance_max_error": 2.220446049250313e-16
+    },
+    {
+      "emitters": 6,
+      "configuration": "fully_inverted",
+      "channel": "collective",
+      "initial_excitations": 6,
+      "peak_tau": 0.23686875284704054,
+      "peak_intensity": 9.2851693349543,
+      "emitted_by_tau_8": 5.999999999999997,
+      "remaining_at_tau_8": -3.083445462385799e-18,
+      "balance_max_error": 3.552713678800501e-15
+    },
+    {
+      "emitters": 6,
+      "configuration": "fully_inverted",
+      "channel": "independent",
+      "initial_excitations": 6,
+      "peak_tau": 0.0,
+      "peak_intensity": 6.0,
+      "emitted_by_tau_8": 5.997987224232583,
+      "remaining_at_tau_8": 0.0020127757674175766,
+      "balance_max_error": 2.6645352591003757e-15
+    },
+    {
+      "emitters": 6,
+      "configuration": "symmetric_partial",
+      "channel": "collective",
+      "initial_excitations": 3,
+      "peak_tau": 0.0,
+      "peak_intensity": 12.0,
+      "emitted_by_tau_8": 3.0000000000000018,
+      "remaining_at_tau_8": 5.027940112220161e-17,
+      "balance_max_error": 2.220446049250313e-15
+    },
+    {
+      "emitters": 6,
+      "configuration": "symmetric_partial",
+      "channel": "independent",
+      "initial_excitations": 3,
+      "peak_tau": 0.0,
+      "peak_intensity": 3.0,
+      "emitted_by_tau_8": 2.9989936121162897,
+      "remaining_at_tau_8": 0.0010063878837094874,
+      "balance_max_error": 1.3322676295501878e-15
+    },
+    {
+      "emitters": 6,
+      "configuration": "localized_one",
+      "channel": "collective",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.16666666666666666,
+      "remaining_at_tau_8": 0.8333333333333334,
+      "balance_max_error": 0.0
+    },
+    {
+      "emitters": 6,
+      "configuration": "localized_one",
+      "channel": "independent",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.9996645373720962,
+      "remaining_at_tau_8": 0.0003354626279040722,
+      "balance_max_error": 2.220446049250313e-16
+    },
+    {
+      "emitters": 7,
+      "configuration": "fully_inverted",
+      "channel": "collective",
+      "initial_excitations": 7,
+      "peak_tau": 0.23390557333219714,
+      "peak_intensity": 12.07612729509646,
+      "emitted_by_tau_8": 6.999999999999997,
+      "remaining_at_tau_8": -2.0894098188268402e-16,
+      "balance_max_error": 4.440892098500626e-15
+    },
+    {
+      "emitters": 7,
+      "configuration": "fully_inverted",
+      "channel": "independent",
+      "initial_excitations": 7,
+      "peak_tau": 0.0,
+      "peak_intensity": 7.0,
+      "emitted_by_tau_8": 6.997651761604685,
+      "remaining_at_tau_8": 0.002348238395320378,
+      "balance_max_error": 6.217248937900877e-15
+    },
+    {
+      "emitters": 7,
+      "configuration": "symmetric_partial",
+      "channel": "collective",
+      "initial_excitations": 3,
+      "peak_tau": 0.0,
+      "peak_intensity": 15.0,
+      "emitted_by_tau_8": 2.999999999999999,
+      "remaining_at_tau_8": 1.0090081176429518e-17,
+      "balance_max_error": 1.3322676295501878e-15
+    },
+    {
+      "emitters": 7,
+      "configuration": "symmetric_partial",
+      "channel": "independent",
+      "initial_excitations": 3,
+      "peak_tau": 0.0,
+      "peak_intensity": 3.0,
+      "emitted_by_tau_8": 2.9989936121162892,
+      "remaining_at_tau_8": 0.0010063878837097786,
+      "balance_max_error": 1.3322676295501878e-15
+    },
+    {
+      "emitters": 7,
+      "configuration": "localized_one",
+      "channel": "collective",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.14285714285714285,
+      "remaining_at_tau_8": 0.8571428571428572,
+      "balance_max_error": 0.0
+    },
+    {
+      "emitters": 7,
+      "configuration": "localized_one",
+      "channel": "independent",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.9996645373720964,
+      "remaining_at_tau_8": 0.00033546262790402025,
+      "balance_max_error": 4.440892098500626e-16
+    },
+    {
+      "emitters": 8,
+      "configuration": "fully_inverted",
+      "channel": "collective",
+      "initial_excitations": 8,
+      "peak_tau": 0.22787721938137395,
+      "peak_intensity": 15.251816555939003,
+      "emitted_by_tau_8": 8.0,
+      "remaining_at_tau_8": -3.4116479177152406e-18,
+      "balance_max_error": 3.552713678800501e-15
+    },
+    {
+      "emitters": 8,
+      "configuration": "fully_inverted",
+      "channel": "independent",
+      "initial_excitations": 8,
+      "peak_tau": 0.0,
+      "peak_intensity": 8.0,
+      "emitted_by_tau_8": 7.997316298976775,
+      "remaining_at_tau_8": 0.0026837010232230634,
+      "balance_max_error": 2.6645352591003757e-15
+    },
+    {
+      "emitters": 8,
+      "configuration": "symmetric_partial",
+      "channel": "collective",
+      "initial_excitations": 4,
+      "peak_tau": 0.0,
+      "peak_intensity": 20.0,
+      "emitted_by_tau_8": 3.9999999999999996,
+      "remaining_at_tau_8": -3.9794537436464525e-17,
+      "balance_max_error": 8.881784197001252e-16
+    },
+    {
+      "emitters": 8,
+      "configuration": "symmetric_partial",
+      "channel": "independent",
+      "initial_excitations": 4,
+      "peak_tau": 0.0,
+      "peak_intensity": 4.0,
+      "emitted_by_tau_8": 3.9986581494883904,
+      "remaining_at_tau_8": 0.0013418505116126877,
+      "balance_max_error": 3.552713678800501e-15
+    },
+    {
+      "emitters": 8,
+      "configuration": "localized_one",
+      "channel": "collective",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.125,
+      "remaining_at_tau_8": 0.875,
+      "balance_max_error": 0.0
+    },
+    {
+      "emitters": 8,
+      "configuration": "localized_one",
+      "channel": "independent",
+      "initial_excitations": 1,
+      "peak_tau": 0.0,
+      "peak_intensity": 1.0,
+      "emitted_by_tau_8": 0.9996645373720963,
+      "remaining_at_tau_8": 0.00033546262790407836,
+      "balance_max_error": 4.440892098500626e-16
+    }
+  ]
+}

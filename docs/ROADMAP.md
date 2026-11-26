@@ -1,0 +1,16 @@
+# Research roadmap
+
+The three modules use finite-dimensional states, tensor-product Hamiltonians, and explicit observables. The shared framework propagates kets for closed systems and density operators for Lindblad dynamics. Hamiltonian entries are angular frequencies with $\hbar$ divided out. Decay rates describe exponential decay in inverse time. A fixed reference rate defines dimensionless time and frequencies for each experiment.
+
+| Phase | Research question and method | Completion evidence |
+| --- | --- | --- |
+| 0. Foundations | Establish a local Git repository, Python environment, dimensionless conventions, module layout, and versioned experiment inputs. | Environment record and a runnable workflow from a fresh checkout. |
+| 1. Closed atom–cavity model | How do coupling and detuning set the speed and attainable probability of one-excitation exchange? Build the atom and oscillator operators, propagate the tensor Hamiltonian, and derive the doublet solution. | Resonant and detuned trajectories, a coupling–detuning sweep, dressed energies, invariant checks, and independently reproduced dynamics. |
+| 2. Atom–cavity losses | How much transfer survives separate cavity loss and atomic spontaneous emission? Derive the Lindblad terms for \(\sqrt{\kappa}a\) and \(\sqrt{\gamma}\sigma_-\). Sweep \(\Delta/g\), \(\kappa/g\), and \(\gamma/g\), including balanced and strongly asymmetric decay. | Compare with zero coupling, zero loss, and equal-rate analytical limits, then check against QuTiP. Report early-time peak probability and time for a declared window, excitation lost by the peak, and late-time survival. |
+| Module A review | How do population-transfer thresholds compare with the onset of oscillatory dynamics? Use the resonant poles to classify damping and compare against extraction and fidelity. | Loss maps, solver sensitivity, and the independent regression audit. |
+| 3. Collective emitters | How does exchange symmetry protect an excitation? Compare shared and local baths, perturb the dark state, and use a timed mismatch to release it. | Dark-state lifetimes, robustness map, controlled release, and finite-size Dicke study. |
+| 4. Spin control and metrology | How accurately can a driven spin be rotated, refocused, or used to estimate field offset? Benchmark Larmor and Rabi dynamics, then apply Ramsey and Hahn echo. | Pulse and gate fidelity, static versus Markovian noise, Monte Carlo uncertainty and coverage, and optimal interrogation under stated budgets. |
+| 6. Comparative investigation | How do coherent exchange, collective symmetry, and refocusing change the survival of a prepared quantum state? For each protocol, define its initial state, target, reference time, and noise model. | Compare target overlap at declared times and separate dynamical loss, leakage, and ensemble dephasing where the model permits. Include phase-sensitive tests when a protocol transfers an unknown superposition. |
+| 7. Research report | Consolidate derivations, numerical verification, figure captions, conclusions and limitations. | A single project report and repeatable generation commands for the portfolio. |
+
+The three core modules are implemented. A separate independent audit of Module C precedes any optional extension or major repository redesign.

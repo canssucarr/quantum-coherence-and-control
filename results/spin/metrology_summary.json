@@ -1,0 +1,258 @@
+{
+  "synthetic": true,
+  "seed": 20261125,
+  "seed_key_tags": {
+    "example": 1,
+    "matched_trials": 2,
+    "dephasing_free_trials": 3,
+    "reconstruction": 4,
+    "numerical_refinement": 5
+  },
+  "generator": "NumPy default_rng PCG64; SeedSequence from integer keys",
+  "field_definition": "B_ref - B_physical",
+  "field_bounds_ut": [
+    -5.0,
+    5.0
+  ],
+  "true_field_offset_ut": 1.65,
+  "proton_gamma_rad_per_ms_per_ut": 0.2675221870829105,
+  "times_ms": [
+    1.2,
+    1.2,
+    3.0,
+    3.0,
+    5.0,
+    5.0
+  ],
+  "phases_rad": [
+    0.0,
+    1.5707963267948966,
+    0.0,
+    1.5707963267948966,
+    0.0,
+    1.5707963267948966
+  ],
+  "matched_t2_ms": 3.8,
+  "readout_contrast": 0.94,
+  "nominal_lr_coverage": 0.95,
+  "lr_chi_square_cutoff": 3.841458820694124,
+  "field_reconstruction_replicates_per_point": 256,
+  "field_reconstruction_max_abs_mean_errors_ut": {
+    "matched": 0.03183913853547455,
+    "ignores_decoherence": 0.20010262014658542
+  },
+  "grid_refinement_max_estimate_change_ut": 1.5867729774576844e-07,
+  "fisher_vs_finite_difference_max_abs_per_ut2": 4.524602914557363e-11,
+  "example": {
+    "shots_per_setting": 60,
+    "count": [
+      46,
+      33,
+      40,
+      44,
+      33,
+      43
+    ],
+    "mle_ut": 1.0546099575971501,
+    "approx_lr95_regions_ut": [
+      [
+        0.6561137371795677,
+        1.4500434987385644
+      ]
+    ],
+    "single_setting_lr95_regions_ut": [
+      [
+        -5.0,
+        -3.039344873463572
+      ],
+      [
+        -1.6579741606661726,
+        1.6579741606661726
+      ],
+      [
+        3.0393448734635724,
+        5.0
+      ]
+    ],
+    "single_setting_exact_aliases_ut": [
+      -3.0473190341272898,
+      -1.65,
+      1.65,
+      3.0473190341272898
+    ],
+    "shortest_quadrature_period_ut": 19.572162642197043
+  },
+  "estimation": [
+    {
+      "case": "matched",
+      "total_shots": 72,
+      "shots_per_setting": 12,
+      "replicates": 1000,
+      "mean_estimate_ut": 1.618207202666285,
+      "bias_ut": -0.03179279733371498,
+      "bias_mc_se_ut": 0.026221966713228625,
+      "std_ut": 0.8292113954292174,
+      "variance_ut2": 0.6875915383096699,
+      "rmse_ut": 0.829406250720154,
+      "crb_std_actual_ut": 0.5295365330836153,
+      "fisher_actual_ut_inverse2": 3.566220108612952,
+      "fisher_assumed_ut_inverse2": 3.566220108612952,
+      "lr95_coverage": 0.941,
+      "coverage_mc_se": 0.007451107300260817,
+      "coverage_wilson_lower": 0.9246390972285408,
+      "coverage_wilson_upper": 0.9539857017871995
+    },
+    {
+      "case": "ideal_dephasing_free",
+      "total_shots": 72,
+      "shots_per_setting": 12,
+      "replicates": 1000,
+      "mean_estimate_ut": 1.653634728922732,
+      "bias_ut": 0.003634728922732067,
+      "bias_mc_se_ut": 0.00501630191853778,
+      "std_ut": 0.158629394936518,
+      "variance_ut2": 0.025163284937925804,
+      "rmse_ut": 0.1585917176504802,
+      "crb_std_actual_ut": 0.14986002103651827,
+      "fisher_actual_ut_inverse2": 44.52751119921173,
+      "fisher_assumed_ut_inverse2": 44.52751119921173,
+      "lr95_coverage": 0.944,
+      "coverage_mc_se": 0.007270763371201131,
+      "coverage_wilson_lower": 0.927976651850269,
+      "coverage_wilson_upper": 0.9566251866145581
+    },
+    {
+      "case": "ignores_decoherence",
+      "total_shots": 72,
+      "shots_per_setting": 12,
+      "replicates": 1000,
+      "mean_estimate_ut": 1.629613472725584,
+      "bias_ut": -0.020386527274416165,
+      "bias_mc_se_ut": 0.03107089578965657,
+      "std_ut": 0.9825479963705073,
+      "variance_ut2": 0.9654005651716984,
+      "rmse_ut": 0.9822681788090447,
+      "crb_std_actual_ut": 0.5295365330836153,
+      "fisher_actual_ut_inverse2": 3.566220108612952,
+      "fisher_assumed_ut_inverse2": 44.52751119921173,
+      "lr95_coverage": 0.639,
+      "coverage_mc_se": 0.01518812035770062,
+      "coverage_wilson_lower": 0.608752162967835,
+      "coverage_wilson_upper": 0.6681839981731807
+    },
+    {
+      "case": "matched",
+      "total_shots": 360,
+      "shots_per_setting": 60,
+      "replicates": 1000,
+      "mean_estimate_ut": 1.659270477730492,
+      "bias_ut": 0.009270477730492188,
+      "bias_mc_se_ut": 0.0076170078316249055,
+      "std_ut": 0.24087093703275025,
+      "variance_ut2": 0.05801880830703514,
+      "rmse_ut": 0.2409288925307209,
+      "crb_std_actual_ut": 0.23681593690890604,
+      "fisher_actual_ut_inverse2": 17.831100543064757,
+      "fisher_assumed_ut_inverse2": 17.831100543064757,
+      "lr95_coverage": 0.945,
+      "coverage_mc_se": 0.007209368904418752,
+      "coverage_wilson_lower": 0.9290916123226243,
+      "coverage_wilson_upper": 0.9575025726252315
+    },
+    {
+      "case": "ideal_dephasing_free",
+      "total_shots": 360,
+      "shots_per_setting": 60,
+      "replicates": 1000,
+      "mean_estimate_ut": 1.648149229676887,
+      "bias_ut": -0.0018507703231131338,
+      "bias_mc_se_ut": 0.0021494411036266205,
+      "std_ut": 0.06797129583846129,
+      "variance_ut2": 0.004620097057959625,
+      "rmse_ut": 0.06796250666132453,
+      "crb_std_actual_ut": 0.06701943882944067,
+      "fisher_actual_ut_inverse2": 222.63755599605867,
+      "fisher_assumed_ut_inverse2": 222.63755599605867,
+      "lr95_coverage": 0.95,
+      "coverage_mc_se": 0.006892024376045114,
+      "coverage_wilson_lower": 0.9346861797557492,
+      "coverage_wilson_upper": 0.9618697376072513
+    },
+    {
+      "case": "ignores_decoherence",
+      "total_shots": 360,
+      "shots_per_setting": 60,
+      "replicates": 1000,
+      "mean_estimate_ut": 1.6638437214902637,
+      "bias_ut": 0.013843721490263711,
+      "bias_mc_se_ut": 0.012047085260251689,
+      "std_ut": 0.3809622858863768,
+      "variance_ut2": 0.1451322632677735,
+      "rmse_ut": 0.3810233321323062,
+      "crb_std_actual_ut": 0.23681593690890604,
+      "fisher_actual_ut_inverse2": 17.831100543064757,
+      "fisher_assumed_ut_inverse2": 222.63755599605867,
+      "lr95_coverage": 0.813,
+      "coverage_mc_se": 0.012330085157856779,
+      "coverage_wilson_lower": 0.7876522642371055,
+      "coverage_wilson_upper": 0.8359521849509368
+    },
+    {
+      "case": "matched",
+      "total_shots": 1800,
+      "shots_per_setting": 300,
+      "replicates": 1000,
+      "mean_estimate_ut": 1.6452463157588584,
+      "bias_ut": -0.004753684241141463,
+      "bias_mc_se_ut": 0.0034418940381500045,
+      "std_ut": 0.1088422462550849,
+      "variance_ut2": 0.011846634569852544,
+      "rmse_ut": 0.10889162249295015,
+      "crb_std_actual_ut": 0.10590730661672305,
+      "fisher_actual_ut_inverse2": 89.15550271532379,
+      "fisher_assumed_ut_inverse2": 89.15550271532379,
+      "lr95_coverage": 0.942,
+      "coverage_mc_se": 0.007391616873188169,
+      "coverage_wilson_lower": 0.9257504237337675,
+      "coverage_wilson_upper": 0.9548667217650018
+    },
+    {
+      "case": "ideal_dephasing_free",
+      "total_shots": 1800,
+      "shots_per_setting": 300,
+      "replicates": 1000,
+      "mean_estimate_ut": 1.6498318528623808,
+      "bias_ut": -0.00016814713761912015,
+      "bias_mc_se_ut": 0.0009523746937920348,
+      "std_ut": 0.030116732182882522,
+      "variance_ut2": 0.0009070175573754718,
+      "rmse_ut": 0.03010213967939798,
+      "crb_std_actual_ut": 0.02997200420730365,
+      "fisher_actual_ut_inverse2": 1113.1877799802933,
+      "fisher_assumed_ut_inverse2": 1113.1877799802933,
+      "lr95_coverage": 0.951,
+      "coverage_mc_se": 0.006826346021115546,
+      "coverage_wilson_lower": 0.9358092984933898,
+      "coverage_wilson_upper": 0.9627389653526394
+    },
+    {
+      "case": "ignores_decoherence",
+      "total_shots": 1800,
+      "shots_per_setting": 300,
+      "replicates": 1000,
+      "mean_estimate_ut": 1.6439187091890664,
+      "bias_ut": -0.006081290810933715,
+      "bias_mc_se_ut": 0.0015908575885591196,
+      "std_ut": 0.05030733412809843,
+      "variance_ut2": 0.002530827867076137,
+      "rmse_ut": 0.05064858474958809,
+      "crb_std_actual_ut": 0.10590730661672305,
+      "fisher_actual_ut_inverse2": 89.15550271532379,
+      "fisher_assumed_ut_inverse2": 1113.1877799802933,
+      "lr95_coverage": 0.875,
+      "coverage_mc_se": 0.010458250331675944,
+      "coverage_wilson_lower": 0.8530561617710384,
+      "coverage_wilson_upper": 0.8940737693647953
+    }
+  ]
+}

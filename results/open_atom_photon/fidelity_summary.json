@@ -1,0 +1,65 @@
+{
+  "window_tau": [
+    0.0,
+    8.0
+  ],
+  "cases": [
+    {
+      "case_index": 0,
+      "label": "Closed resonant",
+      "g_over_g_ref": 1.0,
+      "detuning_over_g_ref": 0.0,
+      "kappa_over_g_ref": 0.0,
+      "gamma_over_g_ref": 0.0,
+      "peak_time_tau": 1.5707963267948966,
+      "phase_correction_radians": 1.5707963267948966,
+      "photon_amplitude_magnitude": 1.0,
+      "photon_population_for_excited_input": 1.0,
+      "unconditional_haar_average": 0.9999999999999999,
+      "unconditional_worst_case": 1.0,
+      "no_jump_accepted_haar_average": 0.9999999999999999,
+      "no_jump_conditional_worst_case": 1.0,
+      "no_jump_worst_fidelity_excited_weight": 1.0,
+      "no_jump_mean_success": 1.0,
+      "no_jump_minimum_success": 1.0
+    },
+    {
+      "case_index": 1,
+      "label": "Balanced losses",
+      "g_over_g_ref": 1.0,
+      "detuning_over_g_ref": 0.0,
+      "kappa_over_g_ref": 0.25,
+      "gamma_over_g_ref": 0.25,
+      "peak_time_tau": 1.4464413322481304,
+      "phase_correction_radians": 1.5707963267948966,
+      "photon_amplitude_magnitude": 0.828153082201962,
+      "photon_population_for_excited_input": 0.6858375275606097,
+      "unconditional_haar_average": 0.8903572819940889,
+      "unconditional_worst_case": 0.6858375275606097,
+      "no_jump_accepted_haar_average": 0.989986801926055,
+      "no_jump_conditional_worst_case": 0.9843993884552747,
+      "no_jump_worst_fidelity_excited_weight": 0.9105775702859128,
+      "no_jump_mean_success": 0.8482768694643725,
+      "no_jump_minimum_success": 0.6965537389287451
+    },
+    {
+      "case_index": 2,
+      "label": "Detuned, fast leakage",
+      "g_over_g_ref": 1.0,
+      "detuning_over_g_ref": 1.0,
+      "kappa_over_g_ref": 3.0,
+      "gamma_over_g_ref": 0.2,
+      "peak_time_tau": 0.9585861669414985,
+      "phase_correction_radians": 2.1625245755730416,
+      "photon_amplitude_magnitude": 0.39623022556080384,
+      "photon_population_for_excited_input": 0.1569983916479655,
+      "unconditional_haar_average": 0.6582431404615956,
+      "unconditional_worst_case": 0.1569983916479655,
+      "no_jump_accepted_haar_average": 0.7400760970313938,
+      "no_jump_conditional_worst_case": 0.2627068746708363,
+      "no_jump_worst_fidelity_excited_weight": 1.0,
+      "no_jump_mean_success": 0.7988090658926983,
+      "no_jump_minimum_success": 0.5976181317853965
+    }
+  ]
+}

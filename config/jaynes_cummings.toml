@@ -1,0 +1,23 @@
+# All couplings and detunings are in g_ref units. Time is tau = g_ref * t.
+[model]
+levels = 2
+
+[dynamics]
+coupling = 1.0
+detunings = [0.0, 2.0]
+time_stop = 8.0
+time_points = 401
+
+[sweep]
+coupling_min = 0.15
+coupling_max = 2.0
+coupling_points = 65
+detuning_min = -6.0
+detuning_max = 6.0
+detuning_points = 121
+
+[energies]
+coupling = 1.0
+detuning_min = -6.0
+detuning_max = 6.0
+detuning_points = 241

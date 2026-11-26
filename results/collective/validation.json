@@ -1,0 +1,54 @@
+{
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "qutip": "5.3.1"
+  },
+  "combined_channel_parameters": {
+    "collective": 0.9,
+    "correlation": 0.78,
+    "independent": 0.12,
+    "mismatch": 0.32,
+    "imbalance": 0.24,
+    "dephasing": 0.08
+  },
+  "errors": {
+    "density_vs_qutip": 2.7468027852303767e-12,
+    "trace": 8.882387992723401e-16,
+    "hermiticity": 1.1123893155135927e-16,
+    "minimum_eigenvalue": -5.341363187577762e-17,
+    "excitation_balance": 1.3322676295501878e-15,
+    "analytical_populations": 3.008260307524324e-12,
+    "analytical_counts": 3.008482352129249e-12
+  },
+  "thresholds": {
+    "density_error": 2e-09,
+    "invariance_and_positivity": 2e-11
+  },
+  "refinement": [
+    {
+      "rtol": 1e-06,
+      "atol": 1e-08,
+      "max_error_vs_reference": 9.601988670837613e-08
+    },
+    {
+      "rtol": 1e-09,
+      "atol": 1e-11,
+      "max_error_vs_reference": 1.6190451757047697e-10
+    },
+    {
+      "rtol": 1e-11,
+      "atol": 1e-13,
+      "max_error_vs_reference": 2.568334434020785e-12
+    }
+  ],
+  "reference_tolerance": [
+    1e-13,
+    1e-15
+  ],
+  "checks": {
+    "density_comparison": true,
+    "invariants": true,
+    "refinement": true
+  }
+}
