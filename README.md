@@ -30,4 +30,4 @@ For full regeneration, run `python -m qcc.reproduce --output results/trials/full
 
 ### Authorship
 
-Cansu Uçar, second-year Physics and Data Science undergraduate at Constructor University Bremen. This independent computational physics project was developed with substantial assistance from AI coding tools, including ChatGPT and Codex, for implementation, testing and documentation. The findings come from simulations and analytical calculations.
+Cansu Uçar, second-year Physics and Data Science undergraduate at Constructor University Bremen. This independent computational physics project was developed with substantial assistance from AI coding tools, including Codex, for implementation, and testing. The findings come from simulations and analytical calculations.
